@@ -1,0 +1,11 @@
+# google_health_mcp.py
+fastmcp>=4.2,<5
+httpx>=0.27
+python-dotenv>=1.0
+
+# server.py / llm.py
+requests
+beautifulsoup4
+
+# tests
+pytest
