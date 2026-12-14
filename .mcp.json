@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "google-health": {
+      "command": "uv",
+      "args": ["run", "--quiet", "google_health_mcp.py"]
+    }
+  }
+}
